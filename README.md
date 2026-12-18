@@ -1,5 +1,10 @@
 # Emberfall Duels
 
+[![make.fun](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/competitions/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Andy-Xue6/emberfall-duels/rank.svg)](https://make.fun/competitions/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Andy-Xue6/emberfall-duels/reward.svg)](https://make.fun/competitions/best-card-game-20261218-0000)
+
+
 An original deck-building card game for the browser. You are the Sparkbinder,
 fighting three guardians of the Ashen Court — the Cinder Fox, the Bog Witch
 and the Ashen Dragon — one duel at a time. Every victory lets you draft a new
